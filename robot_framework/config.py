@@ -13,6 +13,7 @@ SCREENSHOT_SENDER = "robot@friend.dk"
 
 # Constant/Credential names
 ERROR_EMAIL = "Error Email"
+SAP = "SAP Indbetalinger udtræk"
 
 # Constants
 SERVER   = "srvsqlhotel05"
