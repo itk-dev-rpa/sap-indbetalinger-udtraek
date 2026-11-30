@@ -16,15 +16,15 @@ ERROR_EMAIL = "Error Email"
 SAP = "SAP Indbetalinger udtræk"
 
 # Constants
-SERVER   = "srvsqlhotel05"
+SERVER = "srvsqlhotel05"
 DATABASE = "BackDataLake-Test"
-SCHEMA   = "sap"
-TABLE    = "Indbetalinger_test"
-DRIVER   = "ODBC Driver 17 for SQL Server"
+SCHEMA = "sap"
+TABLE = "Indbetalinger_test"
+DRIVER = "ODBC Driver 17 for SQL Server"
 
 LOOKBACK_DAYS = 7  # how many days back (excluding today) to check for missing data
 
 TEST_FILTER_COL = "Nummer_i_basissystem"  # rows containing "test" here are removed
-EXCLUDE     = ["ID_nummer", "Fornavn", "Efternavn", "Anvendelsestekst", "Nummer_i_basissystem"]
-DATE_COLS   = ["Registreringsdato", "Bogføringsdato", "Udligningsdato", "Valørdato"]
+EXCLUDE = ["ID_nummer", "Fornavn", "Efternavn", "Anvendelsestekst", "Nummer_i_basissystem"]
+DATE_COLS = ["Registreringsdato", "Bogføringsdato", "Udligningsdato", "Valørdato"]
 AMOUNT_COLS = ["Beløb"]
