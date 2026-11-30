@@ -72,7 +72,6 @@ def get_date_range(conn: pyodbc.Connection) -> tuple[date, date]:
     return date_from, date_to
 
 
-
 def get_sap_data(date_from: date, date_to: date) -> list[dict]:
     """Search zdkd_rapport_indb for payments cleared in the date range and return the rows as dicts.
     Returns an empty list if the search finds nothing.
