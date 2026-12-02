@@ -13,15 +13,18 @@ SCREENSHOT_SENDER = "robot@friend.dk"
 
 # Constant/Credential names
 ERROR_EMAIL = "Error Email"
+SAP = "SAP Indbetalinger udtræk"
 
+# Constants
+SERVER = "srvsqlhotel05"
+DATABASE = "BackDataLake-Test"
+SCHEMA = "sap"
+TABLE = "Indbetalinger_test"
+DRIVER = "ODBC Driver 17 for SQL Server"
 
-# Queue specific configs
-# ----------------------
+LOOKBACK_DAYS = 7  # how many days back (excluding today) to check for missing data
 
-# The name of the job queue (if any)
-QUEUE_NAME = None
-
-# The limit on how many queue elements to process
-MAX_TASK_COUNT = 100
-
-# ----------------------
+TEST_FILTER_COL = "Nummer_i_basissystem"  # rows containing "test" here are removed
+EXCLUDE = ["ID_nummer", "Fornavn", "Efternavn", "Anvendelsestekst", "Nummer_i_basissystem"]
+DATE_COLS = ["Registreringsdato", "Bogføringsdato", "Udligningsdato", "Valørdato"]
+AMOUNT_COLS = ["Beløb"]
